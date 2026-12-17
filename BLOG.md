@@ -17,7 +17,7 @@ Calendario editorial semanal para responsables de plantas procesadoras, secadero
 | 2 | Cómo registrar señales de plagas en una planta de alimentos | registrar-senales-plagas-planta-alimentos | Ordenar observaciones y facilitar su seguimiento | Publicado el 25/11/2026 |
 | 3 | Puertas, drenajes y aberturas: puntos de acceso que conviene revisar | puntos-acceso-plagas-planta-alimentos | Identificar condiciones de infraestructura a revisar | Propuesto |
 | 4 | Recepción y almacenamiento: qué condiciones conviene incluir en la revisión | recepcion-almacenamiento-control-plagas | Revisar el movimiento y resguardo de insumos | Publicado el 10/12/2026 |
-| 5 | Limpieza, residuos y plagas: cómo pensar el entorno de una planta | limpieza-residuos-plagas-industria-alimentaria | Comprender cómo el entorno influye en la prevención | Propuesto |
+| 5 | Limpieza, residuos y plagas: cómo pensar el entorno de una planta | limpieza-residuos-plagas-industria-alimentaria | Comprender cómo el entorno influye en la prevención | Publicado el 17/12/2026 |
 | 6 | Cómo coordinar una visita de control de plagas con producción | coordinar-control-plagas-produccion | Preparar la operación antes de una intervención | Propuesto |
 | 7 | Qué información reunir antes de consultar por control de plagas | informacion-consulta-control-plagas | Llegar a una primera consulta con datos útiles | Propuesto |
 | 8 | Manejo Integrado de Plagas en secaderos: preguntas para revisar el proceso | mip-secaderos-preguntas | Evaluar necesidades propias de un secadero | Propuesto |
