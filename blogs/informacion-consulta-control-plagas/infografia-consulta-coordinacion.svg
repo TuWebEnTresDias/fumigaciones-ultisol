@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="580" viewBox="0 0 920 580" role="img" aria-labelledby="t d">
+<title id="t">De la consulta a la coordinación</title><desc id="d">Describir contexto, reunir antecedentes y coordinar responsables antes de definir la evaluación profesional.</desc>
+<rect width="920" height="580" rx="26" fill="#edf6fa"/>
+<path d="M0 26Q0 0 26 0H894Q920 0 920 26V128H0Z" fill="#123b5d"/>
+<text x="38" y="51" fill="#ffc28f" font-family="Arial,sans-serif" font-size="29" font-weight="700" letter-spacing="2">CONSULTA DE MIP</text>
+<text x="38" y="104" fill="#fff" font-family="Arial,sans-serif" font-size="44" font-weight="700">Tres pasos para coordinar</text>
+<g font-family="Arial,sans-serif">
+<path d="M95 226v48m0 91v48" stroke="#e68132" stroke-width="6" stroke-linecap="round"/>
+<g transform="translate(34 152)"><rect x="86" width="766" height="119" rx="17" fill="#fff" stroke="#c5dfe8" stroke-width="2"/><circle cx="61" cy="59.5" r="42" fill="#185273"/><text x="61" y="72" font-size="38" text-anchor="middle" fill="#fff" font-weight="700">1</text><text x="111" y="48" font-size="38" fill="#123b5d" font-weight="700">Contexto</text><text x="111" y="88" font-size="31" fill="#375b70">Describí el proceso y las áreas.</text></g>
+<g transform="translate(34 291)"><rect x="86" width="766" height="119" rx="17" fill="#fff" stroke="#c5dfe8" stroke-width="2"/><circle cx="61" cy="59.5" r="42" fill="#185273"/><text x="61" y="72" font-size="38" text-anchor="middle" fill="#fff" font-weight="700">2</text><text x="111" y="48" font-size="38" fill="#123b5d" font-weight="700">Antecedentes</text><text x="111" y="88" font-size="31" fill="#375b70">Reuní los registros disponibles.</text></g>
+<g transform="translate(34 430)"><rect x="86" width="766" height="119" rx="17" fill="#fff" stroke="#c5dfe8" stroke-width="2"/><circle cx="61" cy="59.5" r="42" fill="#e68132"/><text x="61" y="72" font-size="38" text-anchor="middle" fill="#123b5d" font-weight="700">3</text><text x="111" y="48" font-size="38" fill="#123b5d" font-weight="700">Coordinación</text><text x="111" y="88" font-size="31" fill="#375b70">Acordá el contacto responsable.</text></g>
+</g></svg>

@@ -19,7 +19,7 @@ Calendario editorial semanal para responsables de plantas procesadoras, secadero
 | 4 | Recepción y almacenamiento: qué condiciones conviene incluir en la revisión | recepcion-almacenamiento-control-plagas | Revisar el movimiento y resguardo de insumos | Publicado el 10/12/2026 |
 | 5 | Limpieza, residuos y plagas: cómo pensar el entorno de una planta | limpieza-residuos-plagas-industria-alimentaria | Comprender cómo el entorno influye en la prevención | Publicado el 17/12/2026 |
 | 6 | Cómo coordinar una visita de control de plagas con producción | coordinar-control-plagas-produccion | Preparar la operación antes de una intervención | Propuesto |
-| 7 | Qué información reunir antes de consultar por control de plagas | informacion-consulta-control-plagas | Llegar a una primera consulta con datos útiles | Propuesto |
+| 7 | Qué información reunir antes de consultar por control de plagas | informacion-consulta-control-plagas | Llegar a una primera consulta con datos útiles | Publicado el 30/12/2026 |
 | 8 | Manejo Integrado de Plagas en secaderos: preguntas para revisar el proceso | mip-secaderos-preguntas | Evaluar necesidades propias de un secadero | Publicado el 24/12/2026 |
 | 9 | Manejo Integrado de Plagas en molinos: recepción y almacenamiento | mip-molinos-recepcion-almacenamiento | Revisar puntos de atención en molinos | Propuesto |
 | 10 | Envasadoras: cómo contemplar producto, envases y circulación | control-plagas-envasadoras | Preparar la revisión de una planta de envasado | Propuesto |
